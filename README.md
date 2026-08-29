@@ -48,109 +48,25 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-* **[Delphix](https://www.delphix.com/)**
-
-  Enterprise data platform for data virtualization, test data management, data masking and automated provisioning of protected datasets for development, testing and analytics.
-
-
-
-* **[Perforce Delphix](https://www.perforce.com/products/delphix)**
-
-  Enterprise Test Data Management and DataOps platform following Delphix's acquisition by Perforce, supporting data masking, compliant test data and automated data provisioning.
-
-
-
-* **[K2view Test Data Management](https://www.k2view.com/)**
-
-  Test data management platform supporting entity-based data provisioning, synthetic data generation and masking of sensitive fields across distributed enterprise systems.
-
-
-
-* **[Informatica Test Data Management](https://www.informatica.com/)**
-
-  Enterprise data management platform supporting test data provisioning, subsetting, masking and privacy protection across databases and applications.
-
-
-
-* **[DataMasque](https://www.datamasque.com/)**
-
-  Database data masking platform focused on protecting production data when creating development, testing and non-production environments.
-
-
-
-* **[IRI FieldShield](https://www.iri.com/solutions/data-masking)**
-
-  Enterprise structured-data discovery and masking platform supporting classification, de-identification, anonymization and multiple masking techniques for databases and files.
-
-
-
-* **[IRI DarkShield](https://www.iri.com/products/darkshield)**
-
-  Sensitive-data discovery and masking platform extending protection to semi-structured and unstructured data including documents, text, images and NoSQL data sources.
-
-
-
-* **[Oracle Data Masking and Subsetting](https://www.oracle.com/database/enterprise-edition/data-masking-and-subsetting/)**
-
-  Oracle database platform for irreversibly replacing sensitive production information with realistic masked data for non-production environments.
-
-
-
-* **[IBM Optim](https://www.ibm.com/products/optim)**
-
-  Enterprise data lifecycle and test-data platform supporting data privacy, masking, archiving and management of large enterprise datasets.
-
-
-
-* **[Redgate Data Masker](https://www.red-gate.com/)**
-
-  Data masking and test-data protection tooling designed primarily for protecting database copies used outside production environments.
-
-
-
-* **[Mage Data](https://www.magedata.ai/)**
-
-  Enterprise data privacy and test-data platform focused on discovery, masking, anonymization and synthetic data for protecting sensitive information.
-
-
-
-* **[Tonic.ai](https://www.tonic.ai/)**
-
-  Test-data management and synthetic-data platform designed to provide realistic and privacy-preserving datasets for software engineering and analytics.
-
-
-
-* **[Gretel](https://gretel.ai/)**
-
-  Data privacy and synthetic-data platform supporting transformation, anonymization and privacy-preserving data generation.
-
-
-
-* **[Privitar](https://www.privitar.com/)**
-
-  Enterprise privacy-engineering platform focused on de-identification and controlled access to sensitive data.
-
-
-
-* **[Protegrity](https://www.protegrity.com/)**
-
-  Enterprise data-security platform supporting tokenization, encryption and privacy controls for sensitive information.
-
-
-
-* **[Immuta](https://www.immuta.com/)**
-
-  Data security and access-control platform supporting policy-based protection and governed access to sensitive enterprise data.
-
-
-
-* **[BigID](https://bigid.com/)**
-
-  Data discovery and privacy platform supporting identification, classification and governance of sensitive information.
-
-
+| Platform | Description | Starting Pricing | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Delphix](https://www.delphix.com/)** | Enterprise data platform for virtualization, test data management, masking, and automated dataset provisioning. | Starts at ~$45,000/year (or ~$3,750/month per continuous compliance engine tier on cloud marketplaces) | 30-day guided POC trial upon request (limited to 1 non-production engine and scoped pilot dataset) |
+| **[Perforce Delphix](https://www.perforce.com/products/delphix)** | Enterprise Test Data Management and Continuous Compliance suite supporting automated masking and compliant data provisioning. | Starts at ~$45,000/year (capacity tier starting from ~1 TB managed data volume) | 30-day guided pilot/POC trial (scoped to 1 test environment and defined pilot data volume) |
+| **[K2view Test Data Management](https://www.k2view.com/)** | Entity-based test data management platform supporting synthetic data generation and masking across distributed systems. | Starts at ~$1,000/year (base cloud connector tier) to ~$75,000/year for enterprise data product deployments | 30-day free trial on K2view Cloud / iPaaS (limited to 1 business entity and test sandbox) |
+| **[Informatica Test Data Management](https://www.informatica.com/)** | Enterprise data platform supporting test data provisioning, subsetting, masking, and persistent de-identification across databases. | Starts at ~$10,980/month ($131,760/year for 120 IPU/month bundle on AWS Marketplace) | 30-day free trial on IDMC Cloud Data Integration/Quality (limited to cloud sandbox, up to 500 MB per processing job) |
+| **[DataMasque](https://www.datamasque.com/)** | Database data masking platform focused on irreversibly protecting production data when creating dev/test environments. | Starts at $49/hour (or ~$2,000/month base instance license on AWS/Azure Marketplace) | 30-day free trial via AWS/Azure/Snowflake Marketplace (limited to 1,000 rows per table per masking run) |
+| **[IRI FieldShield](https://www.iri.com/solutions/data-masking)** | High-performance structured data discovery, masking, pseudonymization, and encryption platform for databases and flat files. | Starts at $6,000 (first hostname perpetual license) or ~$3,500/year subscription | 14-day free evaluation license upon NDA request (includes IRI Workbench GUI; limited to test datasets) |
+| **[IRI DarkShield](https://www.iri.com/products/darkshield)** | Sensitive data discovery and de-identification engine for unstructured files, documents, images, NoSQL, and semi-structured sources. | Starts at $6,000 (file/image source base license, scaling to $60,000) or ~$3,500/year subscription | 14-day free evaluation license upon NDA request (includes IRI Workbench GUI; limited to local test documents) |
+| **[Oracle Data Masking and Subsetting](https://www.oracle.com/database/enterprise-edition/data-masking-and-subsetting/)** | Native Oracle Database Enterprise Edition pack for discovering sensitive data, irreversibly masking schemas, and subsetting databases. | $11,500 per Processor license or $230 per Named User Plus (NUP) license (plus 22% annual software support) | 30-day free trial on OCI ($300 cloud credits) + Always Free tier for Oracle Data Safe (includes data masking up to 1,000,000 operations/month free) |
+| **[IBM Optim](https://www.ibm.com/products/optim)** | Enterprise data lifecycle and test data platform supporting privacy, masking, archiving, and test data management. | Starts at ~$1,850 per 100 PVU (Processor Value Units) / ~$18,500 base server deployment | 30-day guided POC trial upon request through IBM Passport Advantage / sales engagement (limited to 1 test database instance) |
+| **[Redgate Data Masker](https://www.red-gate.com/)** | Database obfuscation and sanitization tool for SQL Server and Oracle to protect confidential information in test environments. | Starts at ~$1,795/year per database instance (or Redgate Test Data Manager capacity tier starting from ~1 TB) | 14-day free trial with full feature access (no credit card required; limited to 5 test instances/users) |
+| **[Mage Data](https://www.magedata.ai/)** | Enterprise data privacy and test data platform for sensitive data discovery, static/dynamic masking, and synthetic data. | Starts at ~$30,000/year for base enterprise subscription tier | Free interactive online demo (up to 250 characters per test run) + 14-day guided sandbox trial upon request |
+| **[Tonic.ai](https://www.tonic.ai/)** | Test data management, relational database masking, and synthetic data platform for engineering and analytics teams. | Starts at $29/month (Tonic Fabricate Plus tier with $25 monthly credits) or $500/month (Tonic Structural Cloud base tier) | Free forever plan with $5 monthly credits (Tonic Fabricate) / 14-day free trial for Tonic Structural Cloud (full sandbox access) |
+| **[Gretel](https://gretel.ai/)** | Privacy engineering and synthetic data platform supporting PII transformation, differential privacy, and synthetic generation APIs. | Starts at $295/month (Team tier, includes pay-as-you-go at $2.20/credit) | Free forever plan ($0/month) with 15 monthly credits (up to 2 concurrent jobs, 1-hour max runtime per job) |
+| **[Privitar](https://www.privitar.com/)** | Modern data provisioning and privacy engineering platform offering policy-based de-identification, tokenization, and access control. | Starts at ~$60,000/year for base enterprise deployment | 30-day guided POC trial upon request (limited to 1 test cluster and scoped data pipeline) |
+| **[Protegrity](https://www.protegrity.com/)** | Enterprise data-centric security platform providing format-preserving tokenization, encryption, and anonymization. | Starts at ~$50,000/year (core gateway / server subscription tier) | Free Developer Edition (free containerized API toolkit for prototyping/local testing) / 30-day POC trial for Enterprise Edition |
+| **[Immuta](https://www.immuta.com/)** | Data security and access governance platform supporting dynamic data masking, row-level filtering, and differential privacy. | Starts at ~$30,000/year (or consumption-based Immuta Units on AWS Marketplace starting at ~$2,500/month) | 14-day free trial via AWS Marketplace / Immuta cloud sandbox (limited to 5 data sources and 10 test users) |
+| **[BigID](https://bigid.com/)** | Data discovery, classification, and privacy platform supporting identification and remediation of sensitive enterprise information. | Starts at ~$25,000/year for starter discovery and data protection modules | 14-day interactive test-drive trial / guided risk assessment upon request (limited to 5 connected sample data sources) |
 
 ## Open-Source GitHub Projects
 
