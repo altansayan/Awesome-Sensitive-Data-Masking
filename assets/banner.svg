@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0d1527" />
+      <stop offset="100%" stop-color="#070a12" />
+    </linearGradient>
+
+    <!-- Glowing Cyber Gradients -->
+    <linearGradient id="cyberCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#4facfe" />
+    </linearGradient>
+
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#7f00ff" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="subtleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.6"/>
+      <circle cx="40" cy="40" r="1" fill="#00f2fe" fill-opacity="0.3"/>
+    </pattern>
+
+    <style>
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.4; transform: scale(1); }
+        50% { opacity: 0.8; transform: scale(1.05); }
+      }
+      @keyframes rotateShield {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes scanline {
+        0% { transform: translateY(-50px); opacity: 0; }
+        50% { opacity: 0.6; }
+        100% { transform: translateY(380px); opacity: 0; }
+      }
+      @keyframes floatParticle {
+        0%, 100% { transform: translateY(0px) translateX(0px); }
+        50% { transform: translateY(-12px) translateX(8px); }
+      }
+      .pulsing-glow {
+        animation: pulseGlow 4s ease-in-out infinite;
+        transform-origin: center;
+      }
+      .shield-rotator {
+        animation: rotateShield 20s linear infinite;
+        transform-origin: 140px 180px;
+      }
+      .scan-beam {
+        animation: scanline 5s linear infinite;
+      }
+      .floating-particle-1 {
+        animation: floatParticle 6s ease-in-out infinite;
+      }
+      .floating-particle-2 {
+        animation: floatParticle 8s ease-in-out infinite reverse;
+      }
+    </style>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="360" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1200" height="360" fill="url(#grid)" rx="16"/>
+
+  <!-- Glowing Orbs (Dynamic Glow) -->
+  <circle cx="140" cy="180" r="120" fill="#00f2fe" fill-opacity="0.12" filter="url(#glow)" class="pulsing-glow"/>
+  <circle cx="1020" cy="120" r="100" fill="#a855f7" fill-opacity="0.12" filter="url(#glow)" class="pulsing-glow"/>
+  <circle cx="700" cy="280" r="90" fill="#10b981" fill-opacity="0.08" filter="url(#glow)" class="pulsing-glow"/>
+
+  <!-- Scanning Line Beam -->
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="url(#cyberCyan)" stroke-width="2" stroke-opacity="0.4" class="scan-beam" filter="url(#subtleGlow)"/>
+
+  <!-- Graphic Shield / Data Masking Cyber Icon -->
+  <g transform="translate(40, 40)">
+    <!-- Rotating Ring -->
+    <circle cx="100" cy="140" r="75" fill="none" stroke="url(#cyberCyan)" stroke-width="1.5" stroke-dasharray="10 8 4 8" class="shield-rotator" opacity="0.6"/>
+    <circle cx="100" cy="140" r="65" fill="none" stroke="#a855f7" stroke-width="1" stroke-dasharray="6 6" class="shield-rotator" opacity="0.4" style="animation-direction: reverse;"/>
+    
+    <!-- Shield Shape -->
+    <path d="M 100 80 L 145 98 C 145 145 100 185 100 185 C 100 185 55 145 55 98 Z" 
+          fill="url(#shieldGrad)" filter="url(#glow)" opacity="0.85"/>
+    <path d="M 100 85 L 140 102 C 140 140 100 178 100 178 C 100 178 60 140 60 102 Z" 
+          fill="#0d1527" opacity="0.9"/>
+    
+    <!-- Masking / Privacy Keyhole & Binary Eye -->
+    <circle cx="100" cy="122" r="12" fill="none" stroke="#00f2fe" stroke-width="3" filter="url(#subtleGlow)"/>
+    <path d="M 94 130 L 106 130 L 110 152 L 90 152 Z" fill="#00f2fe" filter="url(#subtleGlow)"/>
+    
+    <!-- Binary Matrix Accents -->
+    <text x="80" y="105" fill="#38ef7d" font-family="'Courier New', monospace" font-size="10" font-weight="bold" opacity="0.7">1 0 1</text>
+    <text x="75" y="168" fill="#00f2fe" font-family="'Courier New', monospace" font-size="10" font-weight="bold" opacity="0.7">*** MASK</text>
+  </g>
+
+  <!-- Title & Typography -->
+  <!-- Top Category Tag -->
+  <g transform="translate(240, 75)">
+    <rect x="0" y="0" width="310" height="28" rx="14" fill="#1e293b" fill-opacity="0.8" stroke="#00f2fe" stroke-width="1" stroke-opacity="0.5"/>
+    <circle cx="14" cy="14" r="4" fill="#38ef7d" filter="url(#subtleGlow)"/>
+    <text x="28" y="18" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">
+      PRIVACY &amp; SECURITY ECOSYSTEM
+    </text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="240" y="145" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="-0.5">
+    Awesome <tspan fill="url(#cyberCyan)" filter="url(#subtleGlow)">Sensitive Data Masking</tspan> 🛡️
+  </text>
+
+  <!-- Subtitle -->
+  <text x="240" y="185" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    Curated SaaS Platforms, Enterprise Solutions &amp; Open-Source Privacy Engineering Projects
+  </text>
+
+  <!-- Feature Pills / Badges in Banner -->
+  <g transform="translate(240, 225)">
+    <!-- Pill 1: Static & Dynamic Masking -->
+    <g transform="translate(0, 0)">
+      <rect width="180" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="14" y="22" fill="#38bdf8" font-family="sans-serif" font-size="12" font-weight="600">⚡ Static &amp; Dynamic</text>
+    </g>
+    <!-- Pill 2: PII Detection & NER -->
+    <g transform="translate(192, 0)">
+      <rect width="170" height="34" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="14" y="22" fill="#c084fc" font-family="sans-serif" font-size="12" font-weight="600">🔍 PII Detection &amp; NLP</text>
+    </g>
+    <!-- Pill 3: Anonymization & Tokenization -->
+    <g transform="translate(374, 0)">
+      <rect width="190" height="34" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="14" y="22" fill="#34d399" font-family="sans-serif" font-size="12" font-weight="600">🔒 Tokenization &amp; ARX</text>
+    </g>
+    <!-- Pill 4: Synthetic Data -->
+    <g transform="translate(576, 0)">
+      <rect width="170" height="34" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="14" y="22" fill="#fbbf24" font-family="sans-serif" font-size="12" font-weight="600">🤖 Synthetic Data Gen</text>
+    </g>
+  </g>
+
+  <!-- Tagline / Compliance Bar -->
+  <g transform="translate(240, 290)">
+    <text x="0" y="0" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+      COMPLIANCE READY: <tspan fill="#94a3b8">GDPR</tspan> • <tspan fill="#94a3b8">HIPAA</tspan> • <tspan fill="#94a3b8">PCI DSS</tspan> • <tspan fill="#94a3b8">CCPA / CPRA</tspan> • <tspan fill="#94a3b8">ISO 27701</tspan>
+    </text>
+  </g>
+
+  <!-- Floating Dynamic Tech Particles -->
+  <g class="floating-particle-1">
+    <circle cx="1060" cy="240" r="3" fill="#00f2fe" opacity="0.7" filter="url(#subtleGlow)"/>
+    <circle cx="1120" cy="180" r="2" fill="#38ef7d" opacity="0.6"/>
+    <circle cx="980" cy="280" r="2.5" fill="#a855f7" opacity="0.8"/>
+  </g>
+  <g class="floating-particle-2">
+    <circle cx="1140" cy="90" r="3" fill="#fbc2eb" opacity="0.7"/>
+    <circle cx="1010" cy="60" r="2" fill="#00f2fe" opacity="0.5"/>
+    <circle cx="920" cy="140" r="2.5" fill="#38ef7d" opacity="0.6"/>
+  </g>
+
+  <!-- Decorative Corner Cyber Brackets -->
+  <path d="M 20 50 L 20 20 L 50 20" fill="none" stroke="#00f2fe" stroke-width="2" opacity="0.5"/>
+  <path d="M 1180 50 L 1180 20 L 1150 20" fill="none" stroke="#00f2fe" stroke-width="2" opacity="0.5"/>
+  <path d="M 20 310 L 20 340 L 50 340" fill="none" stroke="#00f2fe" stroke-width="2" opacity="0.5"/>
+  <path d="M 1180 310 L 1180 340 L 1150 340" fill="none" stroke="#00f2fe" stroke-width="2" opacity="0.5"/>
+</svg>
