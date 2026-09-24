@@ -151,6 +151,9 @@ This repository tracks notable **SaaS / hosted enterprise platforms** and **open
 * **[Mimesis](https://github.com/lk-geimfari/mimesis)** [![GitHub stars](https://img.shields.io/github/stars/lk-geimfari/mimesis?style=social&label=Stars&color=white)](https://github.com/lk-geimfari/mimesis/stargazers)  
   High-performance Python synthetic data generator capable of creating massive volumes of realistic, multilingual dummy data for load testing and database anonymization.
 
+* **[Mock Jutsu](https://github.com/altansayan/mock-jutsu-api)** [![GitHub stars](https://img.shields.io/github/stars/altansayan/mock-jutsu-api?style=social&label=Stars&color=white)](https://github.com/altansayan/mock-jutsu-api/stargazers)  
+  Checksum-valid financial and identity test data generator (IBAN MOD-97, Luhn-valid card numbers, TCKN, ISIN), plus real registered BIC/SWIFT codes — unlike format-only fakers, every value passes real validation. CLI, Python SDK, Java library (Maven Central), REST API, and JMeter plugin.
+
 * **[ydata-synthetic](https://github.com/ydataai/ydata-synthetic)** [![GitHub stars](https://img.shields.io/github/stars/ydataai/ydata-synthetic?style=social&label=Stars&color=white)](https://github.com/ydataai/ydata-synthetic/stargazers)  
   Open-source synthetic data generators utilizing Deep Learning generative architectures (WGAN, CTGAN, CramerGAN, TimeGAN) for tabular and time-series data protection.
 
